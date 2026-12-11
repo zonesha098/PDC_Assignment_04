@@ -1,0 +1,25 @@
+Serial processing completed!
+Students processed: 120000
+Records processed: 600000
+Processing time: 4.5692 seconds
+Output files: gpa.csv, ranks.csv, distribution.csv
+Serial processing completed!
+Students processed: 120000
+Records processed: 600000
+Processing time: 2.6328 seconds
+Output files: gpa.csv, ranks.csv, distribution.csv
+Serial processing completed!
+Students processed: 120000
+Records processed: 600000
+Processing time: 3.5062 seconds
+Output files: gpa.csv, ranks.csv, distribution.csv
+Serial processing completed!
+Students processed: 120000
+Records processed: 600000
+Processing time: 3.2587 seconds
+Output files: gpa.csv, ranks.csv, distribution.csv
+Serial processing completed!
+Students processed: 120000
+Records processed: 600000
+Processing time: 2.7523 seconds
+Output files: gpa.csv, ranks.csv, distribution.csv
